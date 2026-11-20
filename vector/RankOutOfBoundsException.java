@@ -1,4 +1,4 @@
-public class RankOutOfBoundsException extends RuntimeException {
+public class RankOutOfBoundsException extends RuntimeException{
     public RankOutOfBoundsException(String erro) {
         super(erro);
     }
